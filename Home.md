@@ -1,5 +1,5 @@
 Welcome to the Projects wiki!
 
 
-
-More will come soon...
+Project title will be We are what we can eat...
+Project is currently on elicitation phase
